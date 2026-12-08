@@ -49,10 +49,3 @@ hl.env("ELECTRON_OZONE_PLATFORM_HINT", "auto")
 -- Cedilla (us-intl with LANG=en_US.UTF-8)
 hl.env("GTK_IM_MODULE", "cedilla")
 hl.env("QT_IM_MODULE", "cedilla")
-
--- NVIDIA
--- See https://wiki.hyprland.org/Nvidia/#environment-variables
-hl.env("LIBVA_DRIVER_NAME", "nvidia")
-hl.env("__GLX_VENDOR_LIBRARY_NAME", "nvidia")
-hl.env("NVD_BACKEND", "direct")
-hl.env("GSK_RENDERER", "ngl")

@@ -1,0 +1,14 @@
+{
+  "socketPath": "/tmp/mcp-w1enRd/mcp.sock",
+  "scheme": "unix",
+  "headers": {
+    "Authorization": "Nonce bc5a8e95-7b46-4c89-b4c3-3401a81fa333"
+  },
+  "pid": 113860,
+  "ideName": "Visual Studio Code",
+  "timestamp": 1796693804476,
+  "workspaceFolders": [
+    "/home/thales/dotfiles"
+  ],
+  "isTrusted": true
+}

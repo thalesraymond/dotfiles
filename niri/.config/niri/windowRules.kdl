@@ -204,6 +204,7 @@ window-rule {
 window-rule {
     match app-id="Thunar"
     open-floating false
+    default-column-width { proportion 0.5; }
     //default-floating-position x=400 y=500 relative-to="bottom-right"
 }
 
