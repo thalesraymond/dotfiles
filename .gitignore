@@ -17,3 +17,6 @@ vscode/.config/Code/*
 vscode/.config/Code/User/*
 !vscode/.config/Code/User/settings.json
 copilot/.copilot/logs/**
+copilot/.copilot/session-state/**
+copilot/.copilot/installed-plugins.lock
+copilot/.copilot/ide/**

@@ -8,6 +8,7 @@ hl.monitor({
     mode     = "2560x1080@144",
     position = "2560x1080",
     scale    = 1,
+    vrr      = 2
 })
 
 hl.monitor({

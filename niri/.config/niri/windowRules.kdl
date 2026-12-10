@@ -160,6 +160,7 @@ window-rule {
     open-on-workspace "games"
     open-focused true
     open-fullscreen true
+    variable-refresh-rate true
 }
 
 // Steam game processes on "games" workspace (fullscreen)
@@ -168,6 +169,7 @@ window-rule {
     open-on-workspace "games"
     open-focused true
     open-fullscreen true
+    variable-refresh-rate true
 }
 
 // Thunar window
