@@ -44,7 +44,7 @@ local startup_apps = {
     -- "discord --start-minimized &",
     "zen-browser &",
     "lutris &",
-    "steam &",
+    "sleep 5 && steam",
 }
 
 hl.on("hyprland.start", function()

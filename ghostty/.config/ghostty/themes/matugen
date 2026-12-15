@@ -1,9 +1,9 @@
-background = #111318
-foreground = #e2e2e9
-cursor-color = #e2e2e9
-cursor-text = #c4c6d0
-selection-background = #bec6dc
-selection-foreground = #283041
+background = #141318
+foreground = #e5e1e9
+cursor-color = #e5e1e9
+cursor-text = #c9c5d0
+selection-background = #c9c3dc
+selection-foreground = #312e41
 
 # black
 palette = 0=#4c4c4c
@@ -22,7 +22,7 @@ palette = 3=#aca98a
 palette = 11=#c4c19e
 
 # blue
-palette = 4=#abc7ff
+palette = 4=#c9beff
 palette = 12=#a39ec4
 
 # magenta

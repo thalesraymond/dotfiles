@@ -246,4 +246,5 @@
   "workbench.sideBar.location": "right",
   "workbench.startupEditor": "none",
   "editor.fontLigatures": true,
+  "chat.tips.enabled": false,
 }

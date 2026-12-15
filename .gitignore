@@ -20,3 +20,4 @@ copilot/.copilot/logs/**
 copilot/.copilot/session-state/**
 copilot/.copilot/installed-plugins.lock
 copilot/.copilot/ide/**
+copilot/.copilot/session-store.db
