@@ -6,103 +6,103 @@
 colors = {}
 
 
-colors.background = "rgba(141318ff)"
+colors.background = "rgba(151218ff)"
 
 colors.error = "rgba(ffb4abff)"
 
 colors.error_container = "rgba(93000aff)"
 
-colors.inverse_on_surface = "rgba(312f36ff)"
+colors.inverse_on_surface = "rgba(332f35ff)"
 
-colors.inverse_primary = "rgba(605790ff)"
+colors.inverse_primary = "rgba(6d538bff)"
 
-colors.inverse_surface = "rgba(e5e1e9ff)"
+colors.inverse_surface = "rgba(e8e0e8ff)"
 
-colors.on_background = "rgba(e5e1e9ff)"
+colors.on_background = "rgba(e8e0e8ff)"
 
 colors.on_error = "rgba(690005ff)"
 
 colors.on_error_container = "rgba(ffdad6ff)"
 
-colors.on_primary = "rgba(31285fff)"
+colors.on_primary = "rgba(3d2459ff)"
 
-colors.on_primary_container = "rgba(e6deffff)"
+colors.on_primary_container = "rgba(eedbffff)"
 
-colors.on_primary_fixed = "rgba(1c1149ff)"
+colors.on_primary_fixed = "rgba(270d43ff)"
 
-colors.on_primary_fixed_variant = "rgba(483f77ff)"
+colors.on_primary_fixed_variant = "rgba(543b72ff)"
 
-colors.on_secondary = "rgba(312e41ff)"
+colors.on_secondary = "rgba(362d40ff)"
 
-colors.on_secondary_container = "rgba(e6dff9ff)"
+colors.on_secondary_container = "rgba(ecddf7ff)"
 
-colors.on_secondary_fixed = "rgba(1c192bff)"
+colors.on_secondary_fixed = "rgba(20182aff)"
 
-colors.on_secondary_fixed_variant = "rgba(484459ff)"
+colors.on_secondary_fixed_variant = "rgba(4d4357ff)"
 
-colors.on_surface = "rgba(e5e1e9ff)"
+colors.on_surface = "rgba(e8e0e8ff)"
 
-colors.on_surface_variant = "rgba(c9c5d0ff)"
+colors.on_surface_variant = "rgba(ccc4cfff)"
 
-colors.on_tertiary = "rgba(482535ff)"
+colors.on_tertiary = "rgba(4b252cff)"
 
-colors.on_tertiary_container = "rgba(ffd8e6ff)"
+colors.on_tertiary_container = "rgba(ffd9deff)"
 
-colors.on_tertiary_fixed = "rgba(301120ff)"
+colors.on_tertiary_fixed = "rgba(321018ff)"
 
-colors.on_tertiary_fixed_variant = "rgba(623b4cff)"
+colors.on_tertiary_fixed_variant = "rgba(653b42ff)"
 
-colors.outline = "rgba(938f99ff)"
+colors.outline = "rgba(958e98ff)"
 
-colors.outline_variant = "rgba(48454eff)"
+colors.outline_variant = "rgba(4a454eff)"
 
-colors.primary = "rgba(c9beffff)"
+colors.primary = "rgba(d9bafaff)"
 
-colors.primary_container = "rgba(483f77ff)"
+colors.primary_container = "rgba(543b72ff)"
 
-colors.primary_fixed = "rgba(e6deffff)"
+colors.primary_fixed = "rgba(eedbffff)"
 
-colors.primary_fixed_dim = "rgba(c9beffff)"
+colors.primary_fixed_dim = "rgba(d9bafaff)"
 
 colors.scrim = "rgba(000000ff)"
 
-colors.secondary = "rgba(c9c3dcff)"
+colors.secondary = "rgba(cfc1daff)"
 
-colors.secondary_container = "rgba(484459ff)"
+colors.secondary_container = "rgba(4d4357ff)"
 
-colors.secondary_fixed = "rgba(e6dff9ff)"
+colors.secondary_fixed = "rgba(ecddf7ff)"
 
-colors.secondary_fixed_dim = "rgba(c9c3dcff)"
+colors.secondary_fixed_dim = "rgba(cfc1daff)"
 
 colors.shadow = "rgba(000000ff)"
 
-colors.source_color = "rgba(1d173cff)"
+colors.source_color = "rgba(c29eebff)"
 
-colors.surface = "rgba(141318ff)"
+colors.surface = "rgba(151218ff)"
 
-colors.surface_bright = "rgba(3a383eff)"
+colors.surface_bright = "rgba(3c383eff)"
 
-colors.surface_container = "rgba(201f25ff)"
+colors.surface_container = "rgba(221e24ff)"
 
-colors.surface_container_high = "rgba(2b292fff)"
+colors.surface_container_high = "rgba(2c292fff)"
 
-colors.surface_container_highest = "rgba(36343aff)"
+colors.surface_container_highest = "rgba(373339ff)"
 
-colors.surface_container_low = "rgba(1c1b20ff)"
+colors.surface_container_low = "rgba(1d1a20ff)"
 
-colors.surface_container_lowest = "rgba(0e0d13ff)"
+colors.surface_container_lowest = "rgba(100d12ff)"
 
-colors.surface_dim = "rgba(141318ff)"
+colors.surface_dim = "rgba(151218ff)"
 
-colors.surface_tint = "rgba(c9beffff)"
+colors.surface_tint = "rgba(d9bafaff)"
 
-colors.surface_variant = "rgba(48454eff)"
+colors.surface_variant = "rgba(4a454eff)"
 
-colors.tertiary = "rgba(edb8cdff)"
+colors.tertiary = "rgba(f2b7c0ff)"
 
-colors.tertiary_container = "rgba(623b4cff)"
+colors.tertiary_container = "rgba(653b42ff)"
 
-colors.tertiary_fixed = "rgba(ffd8e6ff)"
+colors.tertiary_fixed = "rgba(ffd9deff)"
 
-colors.tertiary_fixed_dim = "rgba(edb8cdff)"
+colors.tertiary_fixed_dim = "rgba(f2b7c0ff)"
 

@@ -95,7 +95,7 @@ window-rule {
 }
 
 window-rule {
-    match app-id="code"
+    match app-id="com.microsoft.VSCode"
     open-focused false
     open-maximized false
     open-fullscreen false
@@ -133,7 +133,7 @@ window-rule {
 }
 
 window-rule {
-    match app-id="obsidian"
+    match app-id="md.obsidian.Obsidian"
     open-on-workspace "home"
     open-focused false
     open-maximized false
@@ -160,7 +160,6 @@ window-rule {
     open-on-workspace "games"
     open-focused true
     open-fullscreen true
-    variable-refresh-rate true
 }
 
 // Steam game processes on "games" workspace (fullscreen)
@@ -169,6 +168,15 @@ window-rule {
     open-on-workspace "games"
     open-focused true
     open-fullscreen true
+}
+
+// Enable on-demand VRR for games (Steam, Gamescope, Proton/Wine/umu)
+window-rule {
+    match app-id=r"^steam_app_"
+    match app-id=r"^gamescope$"
+    match app-id=r"(?i)\.exe$"
+    match app-id=r"(?i)^(steam_proton|wine|umu-)"
+    exclude app-id=r"(?i)^(explorer|winecfg|winetricks|regedit|control)\.exe$"
     variable-refresh-rate true
 }
 
